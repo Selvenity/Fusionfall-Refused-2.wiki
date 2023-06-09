@@ -1,8 +1,8 @@
 # Status on Server
-The Servers are currently Offline, sorry!
+The Servers are currently Online!
 
 # Status on Playerbase
-0 players are online.
+1 player is online.
 Sorry, this isn't popular really.
 
 # Current Supported Version
